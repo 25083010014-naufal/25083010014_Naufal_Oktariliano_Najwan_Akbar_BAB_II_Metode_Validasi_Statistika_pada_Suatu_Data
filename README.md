@@ -1,0 +1,1 @@
+# 25083010014_Naufal_Oktariliano_Najwan_Akbar_BAB_II_Metode_Validasi_Statistika_pada_Suatu_Data
